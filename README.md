@@ -38,4 +38,4 @@ The Heltec V3 and V3 Lite devices have the additional USB port on different pins
 ## Software
 The software is a fork of the official Meshtastic firmware and is hosted at [Meshtastic firmware for LoKi](https://github.com/venkyr/meshtastic-firmware-loki).
 
-The build and flashing instructions are unchanged. I personally use Visual Studio Code for editing, and the pio command line for building (`pio run -t build`). I started this project by hand-coding the logic in fall 2025, but as Claude got significantly better in 2026, I shifted to focusing on design and letting Claude do the grunt work!
+The build and flashing instructions are unchanged. I personally use Visual Studio Code for editing, and the pio command line for building. I started this project by hand-coding the logic in fall 2025, but as Claude got significantly better in 2026, I shifted to focusing on design and letting Claude do the grunt work!
